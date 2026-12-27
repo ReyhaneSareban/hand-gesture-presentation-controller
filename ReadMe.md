@@ -2,29 +2,47 @@
 
 Control your presentations using real-time hand tracking with Python.
 
-## Features
-- Next / Previous slide navigation
+## Parts & Features
+
+### Part 1 — Presentation Control
+
+- Next / Previous Slide Navigation
 - Zoom In / Zoom Out
 - Virtual Laser Pointer
 - Spotlight Mode
-- Real-time hand landmark tracking
+- Real-time Hand Landmark Tracking
+
+### Part 2 — Media & Drawing Control
+
+- Volume Control with Hand Gestures
+- Play / Pause Video
+- Air Drawing on Screen
+- Erase Drawings
 
 ## Technologies
+
 - Python
 - OpenCV
 - MediaPipe
 - Tkinter
 - PyAutoGUI
+- Pycaw
+- NumPy
 
 ## Installation
 
+Install the required libraries:
+
 ```bash
-pip install opencv-python mediapipe pyautogui
+pip install opencv-python mediapipe pyautogui pycaw numpy
 ```
 
 ## Run
 
-Open `Hand_Gesture_Presentation_Controller.ipynb` in Jupyter Notebook and run the cells.
+Open the corresponding Jupyter Notebook in Jupyter Notebook and run the cells.
+
+- **Part 1:** `Hand_Gesture_Presentation_Controller.ipynb`
+- **Part 2:** `Hand_Gesture_Presentation_Controller-Part2.ipynb`
 
 Press `Q` to quit.
 
